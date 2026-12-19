@@ -23,9 +23,9 @@
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",
     "@commitlint/config-conventional": "^20.5.0",
-    "@ngwes/groucho-fp": "^2.0.0",
+    "@ngwes/groucho-fp": "^2.0.1",
     "@ngwes/mini-fp": "^2.0.0",
-    "@ngwes/skill-be": "^1.4.0",
+    "@ngwes/skill-be": "^1.6.0",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/exec": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
