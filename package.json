@@ -27,7 +27,7 @@
     "@ngwes/mini-fp": "^2.0.0",
     "@ngwes/skill-be": "^1.6.0",
     "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/exec": "^6.0.3",
+    "@semantic-release/exec": "^8.0.0",
     "@semantic-release/git": "^10.0.1",
     "husky": "^9.1.7",
     "semantic-release": "^25.0.3",
