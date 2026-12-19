@@ -21,7 +21,7 @@
     "bench:code": "skill-be run --config skill-be.code-tests.yaml"
   },
   "devDependencies": {
-    "@commitlint/cli": "^20.5.0",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^20.5.0",
     "@ngwes/groucho-fp": "^2.0.1",
     "@ngwes/mini-fp": "^2.0.0",
