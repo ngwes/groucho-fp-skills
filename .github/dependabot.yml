@@ -6,6 +6,10 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # The skills are tested with skill-be, which does not work with TypeScript 7 yet: ngwes/skill-be#73.
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     groups:
       # The release tooling moves together (its plugins follow semantic-release), majors included.
       release-tooling:
