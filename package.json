@@ -25,15 +25,15 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@ngwes/groucho-fp": "^2.0.1",
     "@ngwes/mini-fp": "^2.0.0",
-    "@ngwes/skill-be": "^1.6.0",
+    "@ngwes/skill-be": "^3.0.0",
     "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/exec": "^8.0.1",
     "@semantic-release/git": "^12.0.0",
     "husky": "^9.1.7",
     "semantic-release": "^26.0.3",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

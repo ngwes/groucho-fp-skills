@@ -22,7 +22,7 @@ jobs:
           cache: npm
       - run: npm ci
       # skill-be's GitHub Action runs the skill-be that npm ci installed.
-      - uses: ngwes/skill-be@v1
-      - uses: ngwes/skill-be@v1
+      - uses: ngwes/skill-be@v3
+      - uses: ngwes/skill-be@v3
         with:
           args: --config skill-be.code-tests.yaml
