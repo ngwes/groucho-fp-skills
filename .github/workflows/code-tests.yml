@@ -40,7 +40,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm install --global @anthropic-ai/claude-code
-      - uses: ngwes/skill-be@v1
+      - uses: ngwes/skill-be@v3
         with:
           command: run
           args: --config skill-be.code-tests.yaml --html
